@@ -65,7 +65,7 @@ for epoch in range(1, epochs+ 1):
 def evaluate(model, criterion, x, y):
     model.eval()    # 평가 모드.
 
-    with torch.no_grad():
+    with torch.no_grad(): # 안전하게
         
         y_predict = model(x)
         loss2 = criterion(y, y_predict)
