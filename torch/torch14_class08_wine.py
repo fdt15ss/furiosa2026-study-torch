@@ -90,7 +90,7 @@ for epoch in range(1, 1 + epochs):
 
 #4. 평가, 예측
 def evaluate(model, criterion, x, y):
-    model.eval()
+    model.eval() # dropout, 배치노말라이제이션 빠짐
 
     with torch.no_grad():
         y_pred = model(x)
