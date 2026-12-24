@@ -85,7 +85,7 @@ for xb, yb in train_loader:
 
 
 
-exit()
+# exit()
 #2. 모델
 class CNN(nn.Module):
     def __init__(self, num_features):
